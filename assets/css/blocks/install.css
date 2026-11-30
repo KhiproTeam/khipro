@@ -108,6 +108,17 @@
   margin-inline: auto;
 }
 
+/* Platform cards on the homepage: 3-up, centered wider */
+.install-grid--platforms {
+  max-width: 64rem;
+}
+
+@media (min-width: 900px) {
+  .install-grid--platforms {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 @media (min-width: 640px) {
   .install-grid {
     grid-template-columns: repeat(2, 1fr);

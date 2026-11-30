@@ -8,6 +8,12 @@ weight: 10
 
 লিনাক্স সিস্টেমে khipro-m17n দুই উপায়ে ব্যবহার করা যায়:
 
+
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ডার্ক ✓</a>
+</div>
+
 1. **ibus-m17n দিয়ে:**  
 এক্ষেত্রে টাইপিং বুস্টার দিয়ে ক্ষিপ্র ব্যবহার করা যাবে।
 2. **fcitx5-m17n দিয়ে:**  

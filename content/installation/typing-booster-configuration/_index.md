@@ -6,6 +6,11 @@ aliases:
 weight: 30
 ---
 
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--off" href="/#variants">ক্ষিপ্র ডার্ক —</a>
+</div>
+
 ## টাইপিং বুস্টার কী?
 <a href="https://mike-fabian.github.io/ibus-typing-booster/" target="_blank" rel="noopener noreferrer">টাইপিং বুস্টার</a> একটি ইন্টেলিজেন্ট টাইপিং অ্যাসিসটেন্ট। এতে অনেক ফিচার রয়েছে, যেমন:  
 - আপনার লেখার অভ্যাসের উপর ভিত্তি করে next word suggestion অর্থাৎ পরবর্তী শব্দ অনুমান করে সাজেশন দিতে পারবে।  

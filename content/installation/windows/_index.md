@@ -14,6 +14,11 @@ weight: 20
 
 ## Khipro Windows Portable-এর মাধ্যমে
 
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ডার্ক ✓</a>
+</div>
+
 উইন্ডোজে ক্ষিপ্র-র ন্যাটিভ সাপোর্ট রয়েছে। _ক্ষিপ্র উইন্ডোজ পোর্টেবলের_ মাধ্যমে উইন্ডোজেও **আপডেটেড** ক্ষিপ্র কিবোর্ড লেআউট অর্থাৎ `khipro-m17n`-এর ন্যায় ব্যবহার করা যাবে।
 
 1. `Khipro Windows Portable`-এর <a href="https://github.com/KhiproTeam/khipro-windows-portable/releases" target="_blank" rel="noopener noreferrer">সর্বশেষ গিটহাব রিলিস</a> থেকে `khipro.exe` ডাউনলোড করুন।
@@ -22,6 +27,7 @@ weight: 20
 4. রাইট ক্লিক মেনু থেকেও ক্ষিপ্র কিবোর্ড অ্যাকটিভ, ইনঅ্যাকটিভ করা যাবে। `Exit` করতে চাইলে রাইট ক্লিক করে `Exit`-এ ক্লিক করুন।
 5. প্রতিবার লগইনে ক্ষিপ্র কিবোর্ড অটো চালু করতে চাইলে `Win+R` চেপে `shell:startup` লিখে এন্টার করলে ওপেন হওয়া ফোল্ডারে `khipro.exe`-কে কপি করে দিন।
 6. ট্রে আইকনের উপর `Hover` করলে ভার্শন এবং কিবোর্ড স্ট্যাটাস দেখতে পাবেন।
+7. রাইট ক্লিক মেনু থেকে **Classic** ও **Dark** — উভয় ভ্যারিয়েন্টই বেছে নিতে পারবেন; নির্বাচিত ভ্যারিয়েন্ট কনফিগে সংরক্ষিত থাকবে। (v1.9 বা ঊর্ধ্বে উভয় ভ্যারিয়েন্টই বিল্ট-ইন)
 
 > [!IMPORTANT]
 Khipro Windows Portable-এ কোনো সাজেশন পাওয়া যাবে না, কিংবা কোনো পপ-আপ ও থাকবে না, এটা একটা লাইটওয়েট ভার্শন। সাজেশন ও অন্যান্য ফিচার চাইলে বর্ণ কিবোর্ডের মাধ্যমে ক্ষিপ্র ইউস করুন।  
@@ -34,6 +40,11 @@ Khipro Windows Portable-এ কোনো সাজেশন পাওয়া য�
 
 
 ## বর্ণ কিবোর্ডের মাধ্যমে
+
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--off" href="/#variants">ক্ষিপ্র ডার্ক ✗</a>
+</div>
 
 কোডপত্রের জনপ্রিয় কিবোর্ড _বর্ণ_ তে ক্ষিপ্র লেআউট বিল্ট-ইন থাকছে।
 

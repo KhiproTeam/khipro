@@ -9,6 +9,11 @@ weight: 25
 অ্যান্ড্রয়েড অপারেটিং সিস্টেমে ক্ষিপ্র ব্যবহার করা যাচ্ছে নিচের উপায়গুলোয়:
 
 # WM Keyboard
+
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ডার্ক ✓</a>
+</div>
 WM কিবোর্ডের [অফিশিয়াল গিটহাব পেজ](https://github.com/wasi-master/wmkeyboard/blob/main/README.md) অনুযায়ী  
 "An open source multilingual Android keyboard with prediction, glide typing, transliteration, emoji search and a 75+ tool toolbox that all run on the phone and never phone home."
 
@@ -21,6 +26,11 @@ WM কিবোর্ডের [অফিশিয়াল গিটহাব প�
 
 
 # Borno Android
+
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--off" href="/#variants">ক্ষিপ্র ডার্ক ✗</a>
+</div>
 
 বর্ণ অ্যান্ড্রয়েডে ক্ষিপ্র লেআউট অফিশিয়ালি যুক্ত করা হয়েছে।
 
@@ -35,6 +45,11 @@ WM কিবোর্ডের [অফিশিয়াল গিটহাব প�
 **ক্ষিপ্র-র অফিশিয়াল** সর্বশেষ ভার্শন: [latest stable](https://github.com/rank-coder/khipro-m17n/releases/latest)
 
 # HeliBoard
+
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--off" href="/#variants">ক্ষিপ্র ডার্ক ✗</a>
+</div>
 
 হেলিবোর্ড একটি ওপেনসোর্স আন্ড্রয়েড কিবোর্ড অ্যাপ। আমাদের কমিউনিটির হাত ধরে ক্ষিপ্র লেআউট এই কিবোর্ডে যুক্ত হয়েছে। নিচের লিংক থেকে হেলিবোর্ড ডাউনলোড করতে পারবেন।
 
