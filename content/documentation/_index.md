@@ -6,7 +6,8 @@ sitemap:
   changefreq: monthly
   priority: 0.8
 ---
-
+বিস্তারিত পরে অ্যাড করা হবে
+<!--
 ক্ষিপ্র [৩৬তম সংস্করণ](https://github.com/rank-coder/khipro-m17n/releases): (তারিখ পরে লেখা হবে)
 
 [Click here to view the Guidelines for Developers](#dbhlprdr-jnj-for-developers)
@@ -1050,3 +1051,5 @@ sitemap:
 > [!NOTE]
 > টাচস্ক্রিনের জন্য উপরে উল্লিখিত ম্যাপিংগুলো বাদ দেওয়ার পাশাপাশি ডাবল দাঁড়ি এবং ঈশ্বর চিহ্নের ম্যাপিংয়ে পরিবর্তন করতে হবে। ম্যাপিং দুটি ডটের পরিবর্তে দাঁড়ি দিয়ে হবে। অর্থাৎ `।f` = `॥` এবং `।ff` = `৺`।
 > টাচস্ক্রিনের এই সকল পরিবর্তন অনুসারে `khipro-m17n`-এর একটি টাচস্ক্রিন সংস্করণ প্রকাশ করা হয়েছে। টাচস্ক্রিন সংস্করণটি এখানে পাওয়া যাবে: [khipro-mim-touchscreen](https://github.com/KhiproTeam/khipro-mim-touchscreen)
+
+-->
