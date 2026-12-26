@@ -11,7 +11,7 @@ repositories:
     icon: "fab fa-github"
     maintainer_name: "Nafee"
     maintainer_link: "https://github.com/rank-coder"
-    description: "ক্ষিপ্র ক্লাসিকের রিপোজিটরি khipro-m17n এর ফর্ক, এবং ক্ষিপ্র ডার্কের ভিত্তিমূলক রিপোজিটরি এটি।"
+    description: "এটি ক্ষিপ্র ক্লাসিকের রিপোজিটরি khipro-m17n এর ফর্ক, এবং ক্ষিপ্র ডার্কের ভিত্তিমূলক রিপোজিটরি।"
     repository_link: "https://github.com/KhiproTeam/khipro-dark-m17n"
   # - name: "khipro-python"
     # icon: "fab fa-github"
