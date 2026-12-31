@@ -8,24 +8,35 @@ weight: 25
 
 অ্যান্ড্রয়েড অপারেটিং সিস্টেমে ক্ষিপ্র ব্যবহার করা যাচ্ছে নিচের উপায়গুলোয়:
 
+
+# Borno Keyboard (New)
+
+<div class="variant-chips">
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
+<a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ডার্ক ✓</a>
+</div>
+
+ইনস্টল করার পরে বাংলা ভাষার অপশন থেকে ক্ষিপ্র লেআউট অ্যাড করে নিতে পারবেন।
+![](Screenshot_20261231_145347_Borno.jpg)
+
+[<img class="store-badge" alt="Get it on Google Play" src="/img/badges/play.svg"/>](https://play.google.com/store/apps/details?id=com.codepotro.borno&pcampaignid=web_share)
+
 # WM Keyboard
 
 <div class="variant-chips">
 <a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
 <a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ডার্ক ✓</a>
 </div>
-WM কিবোর্ডের [অফিশিয়াল গিটহাব পেজ](https://github.com/wasi-master/wmkeyboard/blob/main/README.md) অনুযায়ী  
-"An open source multilingual Android keyboard with prediction, glide typing, transliteration, emoji search and a 75+ tool toolbox that all run on the phone and never phone home."
 
+ইনস্টলের পরে বাংলা ভাষার অপশন থেকে ক্ষিপ্র লেআউট অ্যাড করে নিতে পারবেন।
+![](Screenshot_20261231_145511_WM_Keyboard.jpg)
 
 <a href="https://play.google.com/store/apps/details?id=com.wasimaster.wmkeyboard&pcampaignid=web_share"><img src="/img/badges/play.svg" class="store-badge" alt="Get it on Google Play"></a>
 <a href="https://f-droid.org/packages/com.wasimaster.wmkeyboard/"><img src="/img/badges/fdroid.png" alt="Get it on F-Droid" class="store-badge"></a>
 <a href="https://github.com/wasi-master/wmkeyboard/releases/latest"><img src="/img/badges/github.png" alt="Get the APK from GitHub" class="store-badge"></a>
 <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/wasi-master/wmkeyboard"><img src="/img/badges/obtainium.png" alt="Get it on Obtainium" class="store-badge"></a>
 
-
-
-# Borno Android
+# Borno Keyboard Classic
 
 <div class="variant-chips">
 <a class="variant-chip variant-chip--ok" href="/#variants">ক্ষিপ্র ক্লাসিক ✓</a>
